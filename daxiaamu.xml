@@ -2,17 +2,122 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.daxiaamu.com</id>
     <title>大侠阿木博客</title>
-    <updated>2026-12-18T11:33:22.429Z</updated>
+    <updated>2026-12-18T21:16:37.011Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.daxiaamu.com/wp-content/uploads/2021/09/cropped-android-chrome-512x512-1-32x32.png</icon>
+    <entry>
+        <title type="html"><![CDATA[给 OPPO / 一加小涡轮无线充 2 代做了个立式桌面支架]]></title>
+        <id>https://www.daxiaamu.com/8961/</id>
+        <link href="https://www.daxiaamu.com/8961/"/>
+        <updated>2026-12-18T21:16:25.708Z</updated>
+        <content type="html"><![CDATA[<div class="mdui-card-media mdui-color-theme">
+                <a href="https://www.daxiaamu.com/8961/">
+                        <img src="https://www.daxiaamu.com/wp-content/uploads/2026/12/dxam-turbine2-wp-stand.jpg" data-src="https://www.daxiaamu.com/wp-content/uploads/2026/12/dxam-turbine2-wp-stand.jpg" alt="https://www.daxiaamu.com/wp-content/uploads/2026/12/dxam-turbine2-wp-stand.jpg" title="给 OPPO / 一加小涡轮无线充 2 代做了个立式桌面支架" class="LazyLoadList mdui-color-theme mdui-text-color-theme ls-is-cached lazyloaded">
+                <div class="mdui-card-media-covered ct1">
+            <div class="mdui-card-primary">
+            <div class="mdui-card-primary-title">给 OPPO / 一加小涡轮无线充 2 代做了个立式桌面支架</div>                <div class="mdui-card-primary-subtitle">把小涡轮立在桌上，竖着看消息，横过来看视频。聊聊这次加大的底座、双内楔和藏在立柱里的走线。</div>            </div>
+        </div>
+                </a>
+            </div>
+    <div class="mdui-card-actions">
+                <span class="info">&nbsp;&nbsp;
+            <i class="mdui-icon material-icons info-icon"></i> 15&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i> 2026-12-19&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i>         </span>
+        <a class="mdui-btn mdui-ripple mdui-ripple-white coun-read mdui-text-color-theme-accent" href="https://www.daxiaamu.com/8961/">阅读全文</a>
+    </div>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Passport 自拍屏，把胸牌变成手机的无线取景屏]]></title>
+        <id>https://www.daxiaamu.com/8954/</id>
+        <link href="https://www.daxiaamu.com/8954/"/>
+        <updated>2026-12-18T21:16:25.709Z</updated>
+        <content type="html"><![CDATA[<div class="mdui-card-actions">
+        <a href="https://www.daxiaamu.com/8954/" class="mdui-text-color-theme ainList"><h1>AI Passport 自拍屏，把胸牌变成手机的无线取景屏</h1></a>
+        <p class="ct1-p mdui-text-color-black cont2">将 FoloToy AI Passport 胸牌变成 Android 手机的无线取景屏，支持 NFC 碰一碰投屏、原厂相机快门控制及手机端 USB 刷机。</p>        <div class="mdui-divider underline"></div>
+                <span class="info">&nbsp;&nbsp;
+            <i class="mdui-icon material-icons info-icon"></i> 13&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i> 2026-12-19&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i>         </span>
+        <a class="mdui-btn mdui-ripple mdui-ripple-white coun-read mdui-text-color-theme-accent" href="https://www.daxiaamu.com/8954/">阅读全文</a>
+    </div>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Payload Dumper GUI：Windows 图形化 OTA 解包工具，支持在线提取分区]]></title>
+        <id>https://www.daxiaamu.com/8951/</id>
+        <link href="https://www.daxiaamu.com/8951/"/>
+        <updated>2026-12-18T21:16:25.710Z</updated>
+        <content type="html"><![CDATA[<div class="mdui-card-media mdui-color-theme">
+                <a href="https://www.daxiaamu.com/8951/">
+                        <img src="data:image/gif;base64,R0lGODlhAgABAIAAALGxsQAAACH5BAAAAAAALAAAAAACAAEAAAICBAoAOw==" data-src="https://www.daxiaamu.com/wp-content/uploads/2026/12/payload-dumper-gui.png" alt="https://www.daxiaamu.com/wp-content/uploads/2026/12/payload-dumper-gui.png" title="Payload Dumper GUI：Windows 图形化 OTA 解包工具，支持在线提取分区" class="LazyLoadList mdui-color-theme mdui-text-color-theme lazyload">
+                <div class="mdui-card-media-covered ct1">
+            <div class="mdui-card-primary">
+            <div class="mdui-card-primary-title">Payload Dumper GUI：Windows 图形化 OTA 解包工具，支持在线提取分区</div>                <div class="mdui-card-primary-subtitle">Windows 图形化 OTA 解包工具，支持本地与在线解包、按需提取分区、查看元数据和内核版本，以及检查 ARB。原生 C 开发，提供 32 位和 64 位便携包。</div>            </div>
+        </div>
+                </a>
+            </div>
+    <div class="mdui-card-actions">
+                <span class="info">&nbsp;&nbsp;
+            <i class="mdui-icon material-icons info-icon"></i> 17&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i> 2026-12-19&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i>         </span>
+        <a class="mdui-btn mdui-ripple mdui-ripple-white coun-read mdui-text-color-theme-accent" href="https://www.daxiaamu.com/8951/">阅读全文</a>
+    </div>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[手机CPE：把闲置安卓手机变成随身 Wi-Fi]]></title>
+        <id>https://www.daxiaamu.com/8949/</id>
+        <link href="https://www.daxiaamu.com/8949/"/>
+        <updated>2026-12-18T21:16:25.711Z</updated>
+        <content type="html"><![CDATA[<div class="mdui-card-actions">
+        <a href="https://www.daxiaamu.com/8949/" class="mdui-text-color-theme ainList"><h1>手机CPE：把闲置安卓手机变成随身 Wi-Fi</h1></a>
+        <p class="ct1-p mdui-text-color-black cont2">开源 ROOT 应用手机CPE，让闲置安卓手机自动共享网络、断线恢复，并用大字面板显示实时网速。支持 Wi-Fi、USB 和以太网共享，下载及使用说明见 GitHub。</p>        <div class="mdui-divider underline"></div>
+                <span class="info">&nbsp;&nbsp;
+            <i class="mdui-icon material-icons info-icon"></i> 15&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i> 2026-12-19&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i>         </span>
+        <a class="mdui-btn mdui-ripple mdui-ripple-white coun-read mdui-text-color-theme-accent" href="https://www.daxiaamu.com/8949/">阅读全文</a>
+    </div>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[珠穆朗玛（Qomolangma）— 喜马拉雅去广告与体验优化模块]]></title>
+        <id>https://www.daxiaamu.com/8943/</id>
+        <link href="https://www.daxiaamu.com/8943/"/>
+        <updated>2026-12-18T21:16:25.712Z</updated>
+        <content type="html"><![CDATA[<div class="mdui-card-actions">
+        <a href="https://www.daxiaamu.com/8943/" class="mdui-text-color-theme ainList"><h1>珠穆朗玛（Qomolangma）— 喜马拉雅去广告与体验优化模块</h1></a>
+        <p class="ct1-p mdui-text-color-black cont2">珠穆朗玛是我开发的开源 LSPosed 模块，用于减少安卓版喜马拉雅的广告、推广弹窗和运营提示，并优化启动体验。</p>        <div class="mdui-divider underline"></div>
+                <span class="info">&nbsp;&nbsp;
+            <i class="mdui-icon material-icons info-icon"></i> 12&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i> 2026-12-19&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i>         </span>
+        <a class="mdui-btn mdui-ripple mdui-ripple-white coun-read mdui-text-color-theme-accent" href="https://www.daxiaamu.com/8943/">阅读全文</a>
+    </div>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MiniT-Plus 开源了，给 CyberBrick 迷你坦克加上三种驾驶模式和安卓手机遥控]]></title>
+        <id>https://www.daxiaamu.com/8947/</id>
+        <link href="https://www.daxiaamu.com/8947/"/>
+        <updated>2026-12-18T21:16:25.713Z</updated>
+        <content type="html"><![CDATA[<div class="mdui-card-actions">
+        <a href="https://www.daxiaamu.com/8947/" class="mdui-text-color-theme ainList"><h1>MiniT-Plus 开源了，给 CyberBrick 迷你坦克加上三种驾驶模式和安卓手机遥控</h1></a>
+        <p class="ct1-p mdui-text-color-black cont2">给 CyberBrick Mini T 改了车端固件，又写了个安卓遥控 APP。原来的实体遥控器照样能用，没带遥控器也能用手机开。</p>        <div class="mdui-divider underline"></div>
+                <span class="info">&nbsp;&nbsp;
+            <i class="mdui-icon material-icons info-icon"></i> 11&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i> 2026-12-19&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i>         </span>
+        <a class="mdui-btn mdui-ripple mdui-ripple-white coun-read mdui-text-color-theme-accent" href="https://www.daxiaamu.com/8947/">阅读全文</a>
+    </div>]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[旧手机再利用，免拆免刷机给拓竹 P1S 加一块触控屏（BambuMonitorPro）]]></title>
+        <id>https://www.daxiaamu.com/8944/</id>
+        <link href="https://www.daxiaamu.com/8944/"/>
+        <updated>2026-12-18T21:16:25.714Z</updated>
+        <content type="html"><![CDATA[<div class="mdui-card-actions">
+        <a href="https://www.daxiaamu.com/8944/" class="mdui-text-color-theme ainList"><h1>旧手机再利用，免拆免刷机给拓竹 P1S 加一块触控屏（BambuMonitorPro）</h1></a>
+        <p class="ct1-p mdui-text-color-black cont2">用一台运行 Android 8.0 或更高版本的旧手机，免拆机、免刷机，通过局域网给拓竹 P1S 增加一块横屏控制面板。内附抖音演示和 APK 下载链接。</p>        <div class="mdui-divider underline"></div>
+                <span class="info">&nbsp;&nbsp;
+            <i class="mdui-icon material-icons info-icon"></i> 14&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i> 2026-12-19&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i>         </span>
+        <a class="mdui-btn mdui-ripple mdui-ripple-white coun-read mdui-text-color-theme-accent" href="https://www.daxiaamu.com/8944/">阅读全文</a>
+    </div>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[3D打印：真零、零郡主酸奶桶改装带盖收纳盒]]></title>
         <id>https://www.daxiaamu.com/8929/</id>
         <link href="https://www.daxiaamu.com/8929/"/>
-        <updated>2026-12-18T11:33:11.055Z</updated>
+        <updated>2026-12-18T21:16:25.715Z</updated>
         <content type="html"><![CDATA[<div class="mdui-card-media mdui-color-theme">
                 <a href="https://www.daxiaamu.com/8929/">
-                        <img src="https://www.daxiaamu.com/wp-content/uploads/2026/12/ChatGPT-Image-2026年12月8日-23_53_49-1.png" data-src="https://www.daxiaamu.com/wp-content/uploads/2026/12/ChatGPT-Image-2026年12月8日-23_53_49-1.png" alt="https://www.daxiaamu.com/wp-content/uploads/2026/12/ChatGPT-Image-2026年12月8日-23_53_49-1.png" title="3D打印：真零、零郡主酸奶桶改装带盖收纳盒" class="LazyLoadList mdui-color-theme mdui-text-color-theme ls-is-cached lazyloaded">
+                        <img src="data:image/gif;base64,R0lGODlhAgABAIAAALGxsQAAACH5BAAAAAAALAAAAAACAAEAAAICBAoAOw==" data-src="https://www.daxiaamu.com/wp-content/uploads/2026/12/ChatGPT-Image-2026年12月8日-23_53_49-1.png" alt="https://www.daxiaamu.com/wp-content/uploads/2026/12/ChatGPT-Image-2026年12月8日-23_53_49-1.png" title="3D打印：真零、零郡主酸奶桶改装带盖收纳盒" class="LazyLoadList mdui-color-theme mdui-text-color-theme lazyload">
                 <div class="mdui-card-media-covered ct1">
             <div class="mdui-card-primary">
             <div class="mdui-card-primary-title">3D打印：真零、零郡主酸奶桶改装带盖收纳盒</div>                <div class="mdui-card-primary-subtitle">介绍和说明 这是一个简单的3D打印套件，可以将闲置的酸奶桶废物利用，改造为带螺旋盖子的收纳桶 适用于 其实只适配了一种桶…</div>            </div>
@@ -21,7 +126,7 @@
             </div>
     <div class="mdui-card-actions">
                 <span class="info">&nbsp;&nbsp;
-            <i class="mdui-icon material-icons info-icon"></i> 297&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i> 2026-12-09&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i>         </span>
+            <i class="mdui-icon material-icons info-icon"></i> 304&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i> 2026-12-09&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i>         </span>
         <a class="mdui-btn mdui-ripple mdui-ripple-white coun-read mdui-text-color-theme-accent" href="https://www.daxiaamu.com/8929/">阅读全文</a>
     </div>]]></content>
     </entry>
@@ -29,7 +134,7 @@
         <title type="html"><![CDATA[【全球首发】OPPO、一加、真我通用刷海外版系统、氧OS教程，无需深度测试、无需解锁bootloader]]></title>
         <id>https://www.daxiaamu.com/8914/</id>
         <link href="https://www.daxiaamu.com/8914/"/>
-        <updated>2026-12-18T11:33:11.056Z</updated>
+        <updated>2026-12-18T21:16:25.716Z</updated>
         <content type="html"><![CDATA[<div class="mdui-card-media mdui-color-theme">
                 <a href="https://www.daxiaamu.com/8914/">
                         <img src="data:image/gif;base64,R0lGODlhAgABAIAAALGxsQAAACH5BAAAAAAALAAAAAACAAEAAAICBAoAOw==" data-src="https://www.daxiaamu.com/wp-content/uploads/2026/12/professional-tech-blog-cover.jpg" alt="https://www.daxiaamu.com/wp-content/uploads/2026/12/professional-tech-blog-cover.jpg" title="【全球首发】OPPO、一加、真我通用刷海外版系统、氧OS教程，无需深度测试、无需解锁bootloader" class="LazyLoadList mdui-color-theme mdui-text-color-theme lazyload">
@@ -41,7 +146,7 @@
             </div>
     <div class="mdui-card-actions">
                 <span class="info">&nbsp;&nbsp;
-            <i class="mdui-icon material-icons info-icon"></i> 1,909&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i> 2026-12-06&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i>         </span>
+            <i class="mdui-icon material-icons info-icon"></i> 1,951&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i> 2026-12-06&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i>         </span>
         <a class="mdui-btn mdui-ripple mdui-ripple-white coun-read mdui-text-color-theme-accent" href="https://www.daxiaamu.com/8914/">阅读全文</a>
     </div>]]></content>
     </entry>
@@ -49,111 +154,13 @@
         <title type="html"><![CDATA[花瓣测速4.10.0.111安卓版，一加16 ColorOS 17可用]]></title>
         <id>https://www.daxiaamu.com/8908/</id>
         <link href="https://www.daxiaamu.com/8908/"/>
-        <updated>2026-12-18T11:33:11.057Z</updated>
+        <updated>2026-12-18T21:16:25.717Z</updated>
         <content type="html"><![CDATA[<div class="mdui-card-actions">
         <a href="https://www.daxiaamu.com/8908/" class="mdui-text-color-theme ainList"><h1>花瓣测速4.10.0.111安卓版，一加16 ColorOS 17可用</h1></a>
         <p class="ct1-p mdui-text-color-black cont2">测速效果展示 网盘下载地址 https://pan.quark.cn/s/76380411a562</p>        <div class="mdui-divider underline"></div>
                 <span class="info">&nbsp;&nbsp;
-            <i class="mdui-icon material-icons info-icon"></i> 552&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i> 2026-12-04&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i>         </span>
+            <i class="mdui-icon material-icons info-icon"></i> 559&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i> 2026-12-04&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i>         </span>
         <a class="mdui-btn mdui-ripple mdui-ripple-white coun-read mdui-text-color-theme-accent" href="https://www.daxiaamu.com/8908/">阅读全文</a>
-    </div>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[2026.12.04更新：OPPO、一加OnePlus、真我Realme ColorOS 17 降级到 ColorOS 16 降级包]]></title>
-        <id>https://www.daxiaamu.com/8848/</id>
-        <link href="https://www.daxiaamu.com/8848/"/>
-        <updated>2026-12-18T11:33:11.064Z</updated>
-        <content type="html"><![CDATA[<div class="mdui-card-media mdui-color-theme">
-                <a href="https://www.daxiaamu.com/8848/">
-                        <img src="data:image/gif;base64,R0lGODlhAgABAIAAALGxsQAAACH5BAAAAAAALAAAAAACAAEAAAICBAoAOw==" data-src="https://www.daxiaamu.com/wp-content/uploads/2026/10/欧加真降级包汇总科技横幅.png" alt="https://www.daxiaamu.com/wp-content/uploads/2026/10/欧加真降级包汇总科技横幅.png" title="2026.12.04更新：OPPO、一加OnePlus、真我Realme ColorOS 17 降级到 ColorOS 16 降级包" class="LazyLoadList mdui-color-theme mdui-text-color-theme lazyload">
-                <div class="mdui-card-media-covered ct1">
-            <div class="mdui-card-primary">
-            <div class="mdui-card-primary-title">2026.12.04更新：OPPO、一加OnePlus、真我Realme ColorOS 17 降级到 ColorOS 16 降级包</div>                <div class="mdui-card-primary-subtitle">OPPO、真我、一加：ColorOS 17 降级至 16 降级包汇总 链接失效请反馈酷安@大侠阿木 说明 以下降级包整理自 oplusrom.com，更新…</div>            </div>
-        </div>
-                </a>
-            </div>
-    <div class="mdui-card-actions">
-                <span class="info">&nbsp;&nbsp;
-            <i class="mdui-icon material-icons info-icon"></i> 23,718&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i> 2026-11-13&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i>         </span>
-        <a class="mdui-btn mdui-ripple mdui-ripple-white coun-read mdui-text-color-theme-accent" href="https://www.daxiaamu.com/8848/">阅读全文</a>
-    </div>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[一加真我骁龙8Gen5秒解BL]]></title>
-        <id>https://www.daxiaamu.com/8861/</id>
-        <link href="https://www.daxiaamu.com/8861/"/>
-        <updated>2026-12-18T11:33:11.064Z</updated>
-        <content type="html"><![CDATA[<div class="mdui-card-actions">
-        <a href="https://www.daxiaamu.com/8861/" class="mdui-text-color-theme ainList"><h1>一加真我骁龙8Gen5秒解BL</h1></a>
-        <p class="ct1-p mdui-text-color-black cont2">转载自酷安@悲伤压缩包 众所周知，一加真我现在解锁需要深度测式，虽然基本上都会通过，但等待的时间还是比较煎熬的，现在教你给你的一加真我8Gen5秒解BL（顺便刷上伪回锁，如果不想用伪回锁就擦除efisp分区后进恢复模式格式化） 注意： 解锁会清楚数据，请提前备份 …</p>        <div class="mdui-divider underline"></div>
-                <span class="info">&nbsp;&nbsp;
-            <i class="mdui-icon material-icons info-icon"></i> 5,109&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i> 2026-10-27&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i>         </span>
-        <a class="mdui-btn mdui-ripple mdui-ripple-white coun-read mdui-text-color-theme-accent" href="https://www.daxiaamu.com/8861/">阅读全文</a>
-    </div>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[bandizip 6.X经典官方无广告版本，去除升级]]></title>
-        <id>https://www.daxiaamu.com/8857/</id>
-        <link href="https://www.daxiaamu.com/8857/"/>
-        <updated>2026-12-18T11:33:11.065Z</updated>
-        <content type="html"><![CDATA[<div class="mdui-card-actions">
-        <a href="https://www.daxiaamu.com/8857/" class="mdui-text-color-theme ainList"><h1>bandizip 6.X经典官方无广告版本，去除升级</h1></a>
-        <p class="ct1-p mdui-text-color-black cont2">bandizip是非常好用的解压缩软件，但是官方从7.0加入广告。因此6.29作为的6.x的最后一个版本，就变得十分经典。 因此我为6.29版本做了一个免升级的版本，以原生安装包的形式分享给大家，让大家可以用一辈子。 改动内容 去除更新 没有其他任何改动 下载地址 通过百度…</p>        <div class="mdui-divider underline"></div>
-                <span class="info">&nbsp;&nbsp;
-            <i class="mdui-icon material-icons info-icon"></i> 2,043&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i> 2026-10-24&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i>         </span>
-        <a class="mdui-btn mdui-ripple mdui-ripple-white coun-read mdui-text-color-theme-accent" href="https://www.daxiaamu.com/8857/">阅读全文</a>
-    </div>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[百度网盘7.45.2.1经典绿色免升级版本]]></title>
-        <id>https://www.daxiaamu.com/8853/</id>
-        <link href="https://www.daxiaamu.com/8853/"/>
-        <updated>2026-12-18T11:33:11.066Z</updated>
-        <content type="html"><![CDATA[<div class="mdui-card-actions">
-        <a href="https://www.daxiaamu.com/8853/" class="mdui-text-color-theme ainList"><h1>百度网盘7.45.2.1经典绿色免升级版本</h1></a>
-        <p class="ct1-p mdui-text-color-black cont2">百度网盘7.45.2.1这个版本是官方推荐的经典版本。但是很可惜还是会自动升级到后续版本（那你经典个屁啊） 所以做了个绿化免升级版本。 改动内容 绿色便携版，免安装 屏蔽升级 没有其他任何改动 下载地址 通过百度网盘分享的文件：BaiduNetdisk-7.45.2.1-Green.zip …</p>        <div class="mdui-divider underline"></div>
-                <span class="info">&nbsp;&nbsp;
-            <i class="mdui-icon material-icons info-icon"></i> 3,056&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i> 2026-10-24&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i>         </span>
-        <a class="mdui-btn mdui-ripple mdui-ripple-white coun-read mdui-text-color-theme-accent" href="https://www.daxiaamu.com/8853/">阅读全文</a>
-    </div>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[一加8T ColorOS 16、ColorOS 17移植版]]></title>
-        <id>https://www.daxiaamu.com/8829/</id>
-        <link href="https://www.daxiaamu.com/8829/"/>
-        <updated>2026-12-18T11:33:11.068Z</updated>
-        <content type="html"><![CDATA[<div class="mdui-card-actions">
-        <a href="https://www.daxiaamu.com/8829/" class="mdui-text-color-theme ainList"><h1>一加8T ColorOS 16、ColorOS 17移植版</h1></a>
-        <p class="ct1-p mdui-text-color-black cont2">如果您需要了解一加8T ColorOS移植版的具体内容，请移步项目主页：https://optool.daxiaamu.com/op8tcoloros16、https://optool.daxiaamu.com/op8tcoloros17 为什么想做 一方面手里有个父亲去世后闲置的8T，另一方面本月误续了200刀的Codex Pro 20×，为了不浪费，开了…</p>        <div class="mdui-divider underline"></div>
-                <span class="info">&nbsp;&nbsp;
-            <i class="mdui-icon material-icons info-icon"></i> 5,559&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i> 2026-09-11&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i>         </span>
-        <a class="mdui-btn mdui-ripple mdui-ripple-white coun-read mdui-text-color-theme-accent" href="https://www.daxiaamu.com/8829/">阅读全文</a>
-    </div>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[一加8Pro ColorOS 13.1免登录9008线刷包]]></title>
-        <id>https://www.daxiaamu.com/8824/</id>
-        <link href="https://www.daxiaamu.com/8824/"/>
-        <updated>2026-12-18T11:33:11.069Z</updated>
-        <content type="html"><![CDATA[<div class="mdui-card-actions">
-        <a href="https://www.daxiaamu.com/8824/" class="mdui-text-color-theme ainList"><h1>一加8Pro ColorOS 13.1免登录9008线刷包</h1></a>
-        <p class="ct1-p mdui-text-color-black cont2">免登录 夸克网盘 如需降级至秋意版本，或其他远程救砖刷机升降级，亦可以寻求远程协助：120.oplus.icu</p>        <div class="mdui-divider underline"></div>
-                <span class="info">&nbsp;&nbsp;
-            <i class="mdui-icon material-icons info-icon"></i> 4,701&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i> 2026-08-27&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i>         </span>
-        <a class="mdui-btn mdui-ripple mdui-ripple-white coun-read mdui-text-color-theme-accent" href="https://www.daxiaamu.com/8824/">阅读全文</a>
-    </div>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[RealmeUI 强制启用西班牙语]]></title>
-        <id>https://www.daxiaamu.com/8795/</id>
-        <link href="https://www.daxiaamu.com/8795/"/>
-        <updated>2026-12-18T11:33:11.070Z</updated>
-        <content type="html"><![CDATA[<div class="mdui-card-actions">
-        <a href="https://www.daxiaamu.com/8795/" class="mdui-text-color-theme ainList"><h1>RealmeUI 强制启用西班牙语</h1></a>
-        <p class="ct1-p mdui-text-color-black cont2">有网友来问，为什么真我GT8的系统中没有西班牙语？我看了手里的OPPO Find X9 Pro和一加15，都有西班牙语，我去？这也三六九等？？ 于是做了个APP来强制切换到西班牙语。需要ROOT，即时生效。 下载地址 https://github.com/daxiaamu/RealmeUI-Spanish-Enabler/releases</p>        <div class="mdui-divider underline"></div>
-                <span class="info">&nbsp;&nbsp;
-            <i class="mdui-icon material-icons info-icon"></i> 4,446&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i> 2026-08-09&nbsp;&nbsp;            <i class="mdui-icon material-icons info-icon"></i>         </span>
-        <a class="mdui-btn mdui-ripple mdui-ripple-white coun-read mdui-text-color-theme-accent" href="https://www.daxiaamu.com/8795/">阅读全文</a>
     </div>]]></content>
     </entry>
 </feed>
